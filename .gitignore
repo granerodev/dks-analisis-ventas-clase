@@ -1,0 +1,11 @@
+.DS_Store
+.env
+*.pem
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+data/raw/
+*.parquet
+*.pkl
+*.h5

@@ -1,0 +1,5 @@
+# Dependencias de referencia para fases futuras de análisis.
+# Los scripts y tests base de clase usan solo la biblioteca estándar de Python
+# (no necesitas instalar nada durante las sesiones de Git & GitHub).
+pandas>=2.0.0
+numpy>=1.24.0
